@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --background: 210 40% 98%;          /* Branco Gelo #F8FAFC */
+  --surface: 0 0% 100%;               /* Branco puro para cards elevados */
+  --surface-muted: 210 40% 95%;       /* Superfície sutil */
+  --foreground: 215 28% 12%;          /* Grafite profundo para alto contraste */
+  --muted-foreground: 215 16% 42%;    /* Slate equilibrado WCAG AA */
+  --border: 214 32% 90%;              /* Divisor hairline discreto */
+  --accent: 199 89% 48%;              /* Azul Oceano #0EA5E9 */
+  --accent-strong: 200 94% 38%;       /* Azul Oceano profundo para hover e contraste texto */
+  --accent-soft: 200 92% 95%;         /* Fundo suave azul oceano */
+  --accent-foreground: 0 0% 100%;     /* Branco sobre azul oceano */
+  --danger: 0 72% 48%;
+  --danger-soft: 0 86% 96%;
+  --success: 162 72% 33%;
+  --success-soft: 158 64% 94%;
+  --frame-backdrop: 210 38% 93%;      /* Fundo desktop sutil ao redor do frame 480px */
+}
+
+@layer base {
+  html,
+  body {
+    background-color: hsl(var(--frame-backdrop));
+    color: hsl(var(--foreground));
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.app-shadow-card {
+  box-shadow: 0 6px 24px -10px hsla(215, 28%, 12%, 0.08),
+              0 1px 3px 0 hsla(215, 28%, 12%, 0.04);
+}
+
+.app-shadow-float {
+  box-shadow: 0 12px 32px -12px hsla(199, 89%, 36%, 0.28),
+              0 2px 6px -1px hsla(215, 28%, 12%, 0.06);
+}
+
+.app-shell-shadow {
+  box-shadow: 0 24px 64px -20px hsla(215, 28%, 16%, 0.16),
+              0 0 0 1px hsla(214, 32%, 88%, 0.85);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

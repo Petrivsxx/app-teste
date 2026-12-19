@@ -1,0 +1,6 @@
+{
+  "name": "Odontologia Watanabe",
+  "description": "App de agendamento e acompanhamento odontológico da clínica Odontologia Watanabe em Londrina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
